@@ -26,6 +26,6 @@ yarn create next-app --example with-cloudinary with-cloudinary-app
 pnpm create next-app --example with-cloudinary with-cloudinary-app
 ```
 
-## References
+## References for this project
 
 - Cloudinary API: https://cloudinary.com/documentation/transformation_reference
